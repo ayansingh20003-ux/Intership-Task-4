@@ -1,0 +1,6 @@
+rank,program,component,installed_version,update_to,warning,exploited,exposure,owner,due_by
+1,booking-web,bha-crypt,0.3.6,1.0.0,OPA-2026-0546,yes,internet,Web team,2026-12-08
+2,booking-web,kav-parse,2.4.0-rc.2,2.4.0,OPA-2026-0102,yes,internet,Web team,2026-11-09
+3,booking-web,pex-auth,4.1.0,4.1.2,OPA-2026-0116,yes,internet,Web team,2026-12-08
+4,kiosk-firmware,libpolsql,1.2.13-2+deb12u1,1.2.13-2+deb12u2,OPA-2026-0303,yes,internal,Depot systems team,2026-12-08
+5,payments-adapter,fen-pay,2.3.0,2.3.5,OPA-2026-0208,yes,partner,Payments team,2026-12-08
